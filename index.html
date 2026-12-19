@@ -27,6 +27,11 @@
   .step p { margin:0; color:var(--muted); font-size:15px; }
   .posts { padding:36px 0 48px; }
   .empty { background:var(--card); border:1px dashed var(--line); border-radius:12px; padding:24px; text-align:center; color:var(--muted); }
+  .post { display:block; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:12px; text-decoration:none; color:var(--ink); }
+  .post:hover { border-color:var(--accent); }
+  .post b { display:block; font-size:18px; margin:2px 0 4px; }
+  .pdate { color:var(--muted); font-size:13px; }
+  .pdesc { color:var(--muted); font-size:15px; }
   footer { border-top:1px solid var(--line); padding:22px 0 36px; color:var(--muted); font-size:13px; }
 </style>
 </head>
@@ -56,7 +61,11 @@
   <section class="posts" id="posts">
     <div class="wrap">
       <h2>최근 글</h2>
-      <div class="empty">첫 글을 준비하고 있습니다.</div>
+      <a class="post" href="/posts/001.html">
+        <span class="pdate">2026.12.19</span>
+        <b>토요일 오후에 날아온 "검토해 보세요"</b>
+        <span class="pdesc">고객은 관심 없는 자료를 세일즈에 쓰라는 윗사람. 메일 한 통에 부글부글했던 날.</span>
+      </a>
     </div>
   </section>
 </main>
