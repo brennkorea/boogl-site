@@ -51,8 +51,26 @@
         e.preventDefault();
         const email = document.getElementById("cm-email").value.trim();
         const hint = document.getElementById("cm-hint");
+        const btn = e.target.querySelector("button");
+        btn.disabled = true; btn.textContent = "보내는 중…";
+        hint.className = "cm-hint"; hint.textContent = "잠시만 기다려 주세요.";
         const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: location.href.split("#")[0] } });
-        hint.textContent = error ? "링크를 보내지 못했습니다. 잠시 뒤 다시 시도해 주세요." : "메일함을 확인해 주세요. 링크를 누르면 이 페이지로 돌아옵니다.";
+        if (error) {
+          btn.disabled = false; btn.textContent = "로그인 링크 받기";
+          hint.className = "cm-hint cm-err";
+          hint.textContent = /rate|seconds|limit/i.test(error.message)
+            ? "메일을 너무 자주 요청했습니다. 1분쯤 뒤에 다시 눌러 주세요."
+            : "링크를 보내지 못했습니다. 이메일 주소를 확인하고 다시 시도해 주세요.";
+          return;
+        }
+        hint.className = "cm-hint cm-ok";
+        hint.innerHTML = "✉️ <b>" + esc(email) + "</b>로 메일을 보냈습니다.<br>메일함에서 링크를 누르면 이 페이지로 돌아와 바로 글을 남길 수 있습니다. 메일이 안 보이면 스팸함도 확인해 주세요.";
+        btn.textContent = "보냈습니다 ✓";
+        let left = 60;
+        const t = setInterval(() => {
+          left--; btn.textContent = "다시 보내기 (" + left + "초)";
+          if (left <= 0) { clearInterval(t); btn.disabled = false; btn.textContent = "다시 보내기"; }
+        }, 1000);
       };
     } else {
       const saved = localStorageGet("boogl_nick") || "";
