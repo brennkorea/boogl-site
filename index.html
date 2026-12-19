@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>부글 | 오늘도 부글부글, 그리고 삭이기</title>
+<meta name="description" content="직장인의 하루하루 부글부글한 순간과 그 화를 삭이는 법을 기록하는 블로그입니다.">
+<style>
+  :root { --bg:#faf7f2; --ink:#2b2622; --muted:#7a6f66; --accent:#d9572b; --calm:#3f7d74; --card:#ffffff; --line:#ebe4da; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif; background:var(--bg); color:var(--ink); line-height:1.75; }
+  .wrap { max-width:720px; margin:0 auto; padding:0 22px; }
+  header { padding:28px 0 10px; }
+  .logo { font-size:26px; font-weight:800; letter-spacing:-0.5px; color:var(--ink); text-decoration:none; }
+  .logo span { color:var(--accent); }
+  .hero { padding:48px 0 36px; border-bottom:1px solid var(--line); }
+  .hero h1 { font-size:32px; line-height:1.35; margin:0 0 14px; letter-spacing:-0.8px; }
+  .hero h1 em { font-style:normal; color:var(--accent); }
+  .hero p { color:var(--muted); margin:0; font-size:17px; }
+  .how { padding:36px 0; border-bottom:1px solid var(--line); }
+  .how h2, .posts h2 { font-size:20px; margin:0 0 18px; }
+  .steps { display:grid; gap:12px; }
+  .step { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px; }
+  .step b { display:block; margin-bottom:4px; }
+  .step.hot b { color:var(--accent); }
+  .step.calm b { color:var(--calm); }
+  .step p { margin:0; color:var(--muted); font-size:15px; }
+  .posts { padding:36px 0 48px; }
+  .empty { background:var(--card); border:1px dashed var(--line); border-radius:12px; padding:24px; text-align:center; color:var(--muted); }
+  footer { border-top:1px solid var(--line); padding:22px 0 36px; color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap"><a class="logo" href="/">boo<span>gl</span></a></div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <h1>오늘도 속이 <em>부글부글</em>.<br>그래도 잘 삭이고 갑니다.</h1>
+      <p>직장에서 하루하루 일희일비하는 순간들을 적고, 그 화를 어떻게 삭였는지 기록합니다. 비슷한 날을 보내는 누군가에게 작은 공감이 되길 바랍니다.</p>
+    </div>
+  </section>
+
+  <section class="how">
+    <div class="wrap">
+      <h2>글은 이렇게 씁니다</h2>
+      <div class="steps">
+        <div class="step hot"><b>부글</b><p>오늘 화가 났던 일, 그때 들었던 생각을 그대로 적습니다.</p></div>
+        <div class="step calm"><b>삭임</b><p>그 화를 어떻게 가라앉힐 수 있는지, 다음엔 어떻게 넘길지 몇 줄로 정리합니다.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="posts" id="posts">
+    <div class="wrap">
+      <h2>최근 글</h2>
+      <div class="empty">첫 글을 준비하고 있습니다.</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 boogl. 오늘도 부글부글, 그래도 삭이기.</div>
+</footer>
+</body>
+</html>
