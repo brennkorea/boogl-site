@@ -43,8 +43,22 @@
             <input type="email" id="cm-email" placeholder="이메일 주소" required>
             <button class="cm-btn" type="submit">로그인 링크 받기</button>
           </form>
-          <p class="cm-hint" id="cm-hint">이메일로 온 링크를 누르면 바로 로그인됩니다. 비밀번호는 필요 없습니다.</p>
+          <p class="cm-hint" id="cm-hint">이메일로 온 링크를 누르거나, 메일 속 6자리 숫자를 넣으면 로그인됩니다. 비밀번호는 필요 없습니다.</p>
+          <form id="cm-code" class="cm-row" style="display:none;margin-top:10px">
+            <input id="cm-otp" inputmode="numeric" maxlength="8" placeholder="메일로 받은 숫자">
+            <button class="cm-btn" type="submit">확인</button>
+          </form>
         </div>`;
+      document.getElementById("cm-code").onsubmit = async ev => {
+        ev.preventDefault();
+        const email = document.getElementById("cm-email").value.trim();
+        const token = document.getElementById("cm-otp").value.trim();
+        const hint = document.getElementById("cm-hint");
+        if (!email || !token) return;
+        let r = await sb.auth.verifyOtp({ email, token, type: "email" });
+        if (r.error) r = await sb.auth.verifyOtp({ email, token, type: "signup" });
+        if (r.error) { hint.className = "cm-hint cm-err"; hint.textContent = "숫자가 맞지 않거나 시간이 지났습니다. 다시 보내기를 눌러 새 메일을 받아 주세요."; }
+      };
       const g = document.getElementById("cm-google");
       if (g) g.onclick = () => sb.auth.signInWithOAuth({ provider: "google", options: { redirectTo: location.href } });
       document.getElementById("cm-mail").onsubmit = async e => {
@@ -66,6 +80,7 @@
         hint.className = "cm-hint cm-ok";
         hint.innerHTML = "✉️ <b>" + esc(email) + "</b>로 메일을 보냈습니다.<br>메일함에서 링크를 누르면 이 페이지로 돌아와 바로 글을 남길 수 있습니다. 메일이 안 보이면 스팸함도 확인해 주세요.";
         btn.textContent = "보냈습니다 ✓";
+        document.getElementById("cm-code").style.display = "flex";
         let left = 60;
         const t = setInterval(() => {
           left--; btn.textContent = "다시 보내기 (" + left + "초)";
