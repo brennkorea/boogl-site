@@ -36,6 +36,25 @@
   .quote .mean { font-size:18px; margin:0 0 8px; }
   .quote .src { color:var(--muted); font-size:13px; margin:0; }
   .quote .story { text-align:left; font-size:16px; color:var(--ink); background:#fffdf9; border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin:14px 0 10px; line-height:1.8; }
+  .comments { margin:40px 0 0; padding-top:26px; border-top:2px solid var(--line); }
+  .cm-title { font-size:19px; margin:0 0 4px; color:var(--ink); }
+  .cm-sub { color:var(--muted); font-size:15px; margin:0 0 16px; }
+  .cm-row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .comments input, .comments textarea { width:100%; box-sizing:border-box; font:inherit; font-size:16px; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:#fff; }
+  .cm-row input { flex:1; min-width:180px; width:auto; }
+  .cm-form { display:grid; gap:8px; }
+  .cm-btn { font:inherit; font-size:15px; font-weight:700; background:var(--accent); color:#fff; border:0; border-radius:10px; padding:10px 16px; cursor:pointer; }
+  .cm-google { background:#fff; color:var(--ink); border:1px solid var(--line); width:100%; }
+  .cm-or { text-align:center; color:var(--muted); font-size:13px; margin:8px 0; }
+  .cm-link { background:none; border:0; color:var(--muted); font:inherit; font-size:14px; cursor:pointer; text-decoration:underline; }
+  .cm-hint { color:var(--muted); font-size:13px; margin:8px 0 0; }
+  .cm-list { list-style:none; padding:0; margin:22px 0 0; }
+  .cm-item { background:#fff; border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin-bottom:10px; }
+  .cm-item p { margin:4px 0 0; font-size:16px; }
+  .cm-meta { display:flex; gap:10px; align-items:center; font-size:14px; }
+  .cm-meta span { color:var(--muted); font-size:13px; }
+  .cm-del { margin-left:auto; background:none; border:0; color:var(--muted); font-size:13px; cursor:pointer; }
+  .cm-empty { color:var(--muted); font-size:15px; }
   .back { display:inline-block; margin-top:30px; color:var(--muted); text-decoration:none; }
   footer { border-top:1px solid var(--line); padding:22px 0 36px; color:var(--muted); font-size:13px; }
 </style>
@@ -83,10 +102,15 @@
       <p class="src">— 『방여승람』에 전하는 이야기</p>
     </div>
 
+    <section id="comments" class="comments" data-post="003"></section>
+
     <a class="back" href="/">← 목록으로</a>
   </div>
 </article>
 
 <footer><div class="wrap">© 2026 boogl. 오늘도 부글부글, 그래도 삭이기.</div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/js/config.js"></script>
+<script src="/js/comments.js"></script>
 </body>
 </html>
