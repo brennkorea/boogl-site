@@ -1,51 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
-  <!-- background: living room -->
-  <rect width="640" height="400" rx="16" fill="#fff8ef"/>
-  <rect x="0" y="300" width="640" height="100" fill="#efe3d3"/>
-  <!-- window with sunny weekend sky -->
-  <rect x="440" y="40" width="150" height="110" rx="6" fill="#cfe8f5" stroke="#8a7d70" stroke-width="4"/>
-  <line x1="515" y1="40" x2="515" y2="150" stroke="#8a7d70" stroke-width="4"/>
-  <circle cx="560" cy="75" r="16" fill="#ffd45c"/>
-  <text x="515" y="30" text-anchor="middle" font-size="15" fill="#8a7d70">토요일 오후 2:45</text>
-
-  <!-- sofa -->
-  <rect x="60" y="230" width="300" height="80" rx="20" fill="#7aa59c"/>
-  <rect x="40" y="215" width="40" height="100" rx="16" fill="#6a948b"/>
-  <rect x="340" y="215" width="40" height="100" rx="16" fill="#6a948b"/>
-
-  <!-- person body -->
-  <rect x="160" y="200" width="90" height="70" rx="24" fill="#4a6fa5"/>
-  <!-- head (red, boiling) -->
-  <circle cx="205" cy="170" r="42" fill="#f08a6c"/>
-  <!-- angry eyebrows & eyes -->
-  <line x1="182" y1="155" x2="200" y2="163" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
-  <line x1="228" y1="155" x2="210" y2="163" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="192" cy="172" r="4" fill="#2b2622"/>
-  <circle cx="218" cy="172" r="4" fill="#2b2622"/>
-  <!-- gritted mouth -->
-  <rect x="190" y="186" width="30" height="10" rx="3" fill="#fff" stroke="#2b2622" stroke-width="2"/>
-  <line x1="200" y1="186" x2="200" y2="196" stroke="#2b2622" stroke-width="1.5"/>
-  <line x1="210" y1="186" x2="210" y2="196" stroke="#2b2622" stroke-width="1.5"/>
-
-  <!-- steam -->
-  <path d="M185 120 q-10 -15 0 -30 q10 -15 0 -30" fill="none" stroke="#b3261e" stroke-width="5" stroke-linecap="round"/>
-  <path d="M205 115 q-10 -15 0 -30 q10 -15 0 -30" fill="none" stroke="#b3261e" stroke-width="5" stroke-linecap="round"/>
-  <path d="M225 120 q-10 -15 0 -30 q10 -15 0 -30" fill="none" stroke="#b3261e" stroke-width="5" stroke-linecap="round"/>
-  <text x="250" y="80" font-size="26" font-weight="800" fill="#b3261e">부글부글</text>
-
-  <!-- arm holding phone -->
-  <path d="M245 225 q40 -5 55 -35" fill="none" stroke="#4a6fa5" stroke-width="18" stroke-linecap="round"/>
-  <rect x="290" y="150" width="34" height="58" rx="6" fill="#2b2622"/>
-  <rect x="294" y="156" width="26" height="44" rx="3" fill="#e9f3ff"/>
-
-  <!-- notification bubble from phone -->
-  <path d="M330 160 L360 150 L360 170 Z" fill="#ffffff" stroke="#d9572b" stroke-width="3"/>
-  
-  <rect x="356" y="110" width="250" height="78" rx="14" fill="#ffffff" stroke="#d9572b" stroke-width="3"/>
-  <text x="372" y="138" font-size="14" fill="#7a6f66">📩 전체 메일</text>
-  <text x="372" y="166" font-size="17" font-weight="700" fill="#2b2622">"만들었으니 검토해 보세요"</text>
-
-  <!-- caption -->
-  <rect x="20" y="335" width="600" height="46" rx="10" fill="#ffffff" stroke="#ebe4da"/>
-  <text x="320" y="364" text-anchor="middle" font-size="18" font-weight="700" fill="#2b2622">쉬는 날에도 끓는 건 물이 아니라 내 속.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect width="640" height="500" rx="16" fill="#fff"/>
+<rect x="16" y="14" width="608" height="50" rx="12" fill="#fdf0ea" stroke="#d9572b" stroke-width="2.5"/>
+<text x="320" y="46" text-anchor="middle" font-size="18" font-weight="800" fill="#2b2622">📩 토요일 오후 2:45, 전 직원에게 "만들었으니 검토해 보세요"</text>
+<rect x="16" y="76" width="296" height="188" rx="12" fill="#fff8ef" stroke="#2b2622" stroke-width="2.5"/>
+<rect x="328" y="76" width="296" height="188" rx="12" fill="#eef4fa" stroke="#2b2622" stroke-width="2.5"/>
+<rect x="16" y="276" width="296" height="188" rx="12" fill="#f3f7ee" stroke="#2b2622" stroke-width="2.5"/>
+<rect x="328" y="276" width="296" height="188" rx="12" fill="#f7f0f7" stroke="#2b2622" stroke-width="2.5"/>
+<rect x="46" y="186" width="200" height="50" rx="14" fill="#7aa59c"/><rect x="56" y="166" width="180" height="40" rx="14" fill="#6a948b"/>
+<path d="M96 236 Q94 208 116 202 L136 202 Q158 208 156 236 Z" fill="#4a6fa5"/>
+<ellipse cx="126" cy="168" rx="30" ry="33" fill="#f2a487"/><path d="M96 162 Q97 130 126 130 Q156 130 156 162 Q146 146 126 147 Q107 147 96 162 Z" fill="#3a2e28"/><path d="M109 160 L121 165" stroke="#2b2622" stroke-width="3.5" stroke-linecap="round"/><path d="M143 160 L131 165" stroke="#2b2622" stroke-width="3.5" stroke-linecap="round"/><circle cx="117" cy="173" r="3" fill="#2b2622"/><circle cx="135" cy="173" r="3" fill="#2b2622"/><path d="M117 187 Q126 181 135 187" stroke="#2b2622" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="109" cy="180" rx="5" ry="3" fill="#e0614a" opacity=".45"/><ellipse cx="143" cy="180" rx="5" ry="3" fill="#e0614a" opacity=".45"/>
+<path d="M110 128 q-7 -10 0 -20 q7 -10 0 -20" fill="none" stroke="#b3261e" stroke-width="4" stroke-linecap="round"/><path d="M126 128 q-7 -10 0 -20 q7 -10 0 -20" fill="none" stroke="#b3261e" stroke-width="4" stroke-linecap="round"/><path d="M142 128 q-7 -10 0 -20 q7 -10 0 -20" fill="none" stroke="#b3261e" stroke-width="4" stroke-linecap="round"/><g transform="translate(150 128)" stroke="#b3261e" stroke-width="3" stroke-linecap="round" fill="none"><path d="M0 5 Q5 5 5 0"/><path d="M10 0 Q10 5 15 5"/><path d="M15 10 Q10 10 10 15"/><path d="M5 15 Q5 10 0 10"/></g>
+<path d="M152 220 Q176 218 178 194" stroke="#4a6fa5" stroke-width="13" fill="none" stroke-linecap="round"/><g transform="rotate(-8 178 179)"><rect x="168" y="162" width="20" height="34" rx="4" fill="#2b2622"/><rect x="171" y="166" width="14" height="25" rx="2" fill="#e9f3ff"/></g>
+<rect x="196" y="94" width="104" height="34" rx="17" fill="#fff" stroke="#2b2622" stroke-width="2.5"/><text x="248.0" y="117" text-anchor="middle" font-size="16" font-weight="700" fill="#2b2622">부글부글</text>
+<rect x="348" y="208" width="256" height="12" fill="#a07850"/><rect x="368" y="220" width="10" height="40" fill="#8a6644"/><rect x="574" y="220" width="10" height="40" fill="#8a6644"/>
+<rect x="478" y="132" width="110" height="70" rx="6" fill="#2b2622"/><rect x="484" y="138" width="98" height="56" rx="3" fill="#dfeefe"/><rect x="526" y="202" width="14" height="8" fill="#2b2622"/>
+<text x="533" y="162" text-anchor="middle" font-size="12" fill="#2b2622">📩 새 메일 1</text><rect x="496" y="170" width="74" height="5" rx="2" fill="#9db7d6"/><rect x="496" y="180" width="54" height="5" rx="2" fill="#9db7d6"/>
+<path d="M388 220 Q386 208 408 202 L428 202 Q450 208 448 220 Z" fill="#7a5ea8"/>
+<ellipse cx="418" cy="168" rx="30" ry="33" fill="#f5c6a5"/><path d="M385 196 Q380 128 418 130 Q456 128 451 196 L444 196 Q446 154 418 148 Q390 154 392 196 Z" fill="#2b2622"/><circle cx="409" cy="171" r="6" fill="#fff" stroke="#2b2622" stroke-width="2"/><circle cx="427" cy="171" r="6" fill="#fff" stroke="#2b2622" stroke-width="2"/><circle cx="409" cy="167" r="2.5" fill="#2b2622"/><circle cx="427" cy="167" r="2.5" fill="#2b2622"/><line x1="410" y1="186" x2="426" y2="186" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/><ellipse cx="401" cy="180" rx="5" ry="3" fill="#e0614a" opacity=".45"/><ellipse cx="435" cy="180" rx="5" ry="3" fill="#e0614a" opacity=".45"/>
+<rect x="344" y="92" width="130" height="34" rx="17" fill="#fff" stroke="#2b2622" stroke-width="2.5"/><text x="409.0" y="115" text-anchor="middle" font-size="16" font-weight="700" fill="#2b2622">주말인데…</text>
+<circle cx="266" cy="336" r="30" fill="#8fc07a"/><rect x="261" y="356" width="10" height="60" fill="#8a6644"/><rect x="16" y="426" width="296" height="38" rx="0" fill="#dbe8cf"/>
+<path d="M98 436 Q96 412 116 406 L136 406 Q156 412 154 436 Z" fill="#d98a3a"/>
+<ellipse cx="126" cy="372" rx="30" ry="33" fill="#e8b48f"/><path d="M96 374 Q96 358 102 358 M156 374 Q156 358 150 358" stroke="#555" stroke-width="6" fill="none" stroke-linecap="round"/><ellipse cx="120" cy="350" rx="8" ry="4" fill="#fff" opacity=".35"/><path d="M110 362 Q117 357 123 362" stroke="#2b2622" stroke-width="3" fill="none"/><path d="M142 362 Q135 357 129 362" stroke="#2b2622" stroke-width="3" fill="none"/><circle cx="117" cy="375" r="3" fill="#2b2622"/><circle cx="135" cy="375" r="3" fill="#2b2622"/><ellipse cx="126" cy="390" rx="6" ry="7" fill="#2b2622"/><ellipse cx="109" cy="384" rx="5" ry="3" fill="#e0614a" opacity=".45"/><ellipse cx="143" cy="384" rx="5" ry="3" fill="#e0614a" opacity=".45"/>
+<path d="M100 424 Q78 418 80 394" stroke="#d98a3a" stroke-width="13" fill="none" stroke-linecap="round"/><g transform="rotate(8 78 379)"><rect x="68" y="362" width="20" height="34" rx="4" fill="#2b2622"/><rect x="71" y="366" width="14" height="25" rx="2" fill="#e9f3ff"/></g>
+<text x="162" y="342" font-size="30" font-weight="900" fill="#b3261e">!?</text>
+<rect x="166" y="384" width="130" height="34" rx="17" fill="#fff" stroke="#2b2622" stroke-width="2.5"/><text x="231.0" y="407" text-anchor="middle" font-size="16" font-weight="700" fill="#2b2622">또 시작이네</text>
+<rect x="348" y="386" width="256" height="50" rx="10" fill="#c9b6d6"/><rect x="348" y="376" width="256" height="20" rx="8" fill="#e6dcef"/><rect x="358" y="358" width="70" height="30" rx="12" fill="#fff"/>
+<ellipse cx="398" cy="346" rx="30" ry="33" fill="#f2a487"/><path d="M368 340 Q369 308 398 308 Q428 308 428 340 Q418 324 398 325 Q379 325 368 340 Z" fill="#6b4a2e"/><path d="M384 349 Q389 353 394 349" stroke="#2b2622" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M412 349 Q407 353 402 349" stroke="#2b2622" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M390 365 Q398 360 406 365" stroke="#2b2622" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="381" cy="358" rx="5" ry="3" fill="#e0614a" opacity=".45"/><ellipse cx="415" cy="358" rx="5" ry="3" fill="#e0614a" opacity=".45"/>
+<path d="M428 386 Q468 376 488 336" stroke="#3f7d74" stroke-width="13" fill="none" stroke-linecap="round"/><g transform="rotate(15 490 317)"><rect x="480" y="300" width="20" height="34" rx="4" fill="#2b2622"/><rect x="483" y="304" width="14" height="25" rx="2" fill="#e9f3ff"/></g>
+<path d="M440 352 q8 -6 16 0 q8 6 16 0" stroke="#9a8f86" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M444 364 q8 -6 16 0" stroke="#9a8f86" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="478" y="424" width="130" height="34" rx="17" fill="#fff" stroke="#2b2622" stroke-width="2.5"/><text x="543.0" y="447" text-anchor="middle" font-size="16" font-weight="700" fill="#2b2622">하아… 검토?</text>
+<text x="320" y="488" text-anchor="middle" font-size="17" font-weight="700" fill="#2b2622">같은 메일, 같은 시각. 집집마다 부글부글.</text>
 </svg>
