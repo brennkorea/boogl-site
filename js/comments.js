@@ -107,4 +107,23 @@
       form.reset(); chk.checked = false;
     };
   });
+
+  // ---------- 첫 화면: 글별 댓글 수와 새 댓글 표시 ----------
+  const postLinks = document.querySelectorAll('a.post[href^="/posts/"]');
+  if (sb && postLinks.length) {
+    sb.from("comments").select("post_slug, created_at").order("created_at", { ascending: false }).limit(2000).then(({ data, error }) => {
+      if (error || !data) return;
+      const cnt = {}, last = {};
+      data.forEach(c => { cnt[c.post_slug] = (cnt[c.post_slug] || 0) + 1; if (!last[c.post_slug]) last[c.post_slug] = new Date(c.created_at); });
+      const dayAgo = Date.now() - 24 * 60 * 60 * 1000;
+      postLinks.forEach(a => {
+        const m = a.getAttribute("href").match(/posts\/(\d+)\.html/); if (!m) return;
+        const n = cnt[m[1]]; if (!n) return;
+        const date = a.querySelector(".pdate"); if (!date) return;
+        let html = ` <span class="cmc">💬 ${n}</span>`;
+        if (last[m[1]] && last[m[1]].getTime() > dayAgo) html += ` <span class="cmnew">N</span>`;
+        date.insertAdjacentHTML("afterend", html);
+      });
+    });
+  }
 })();
