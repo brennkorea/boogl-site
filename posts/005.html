@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>화내봤자 나만 손해 | boogl</title>
+<meta name="description" content="화를 내서 좋아진다면 내겠지만, 대부분은 나만 손해다. 화를 내기 전에 따져 보는 법.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=Gaegu:wght@700&display=swap">
+<style>
+  :root { --bg:#faf7f2; --ink:#2b2622; --muted:#7a6f66; --accent:#d9572b; --calm:#3f7d74; --line:#ebe4da; --card:#fff; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif; background:var(--bg); color:var(--ink); line-height:1.85; }
+  .wrap { max-width:680px; margin:0 auto; padding:0 22px; }
+  header { padding:28px 0 10px; }
+  .logo { font-size:24px; font-weight:800; color:#d9572b; text-decoration:none; }
+  .logo span { color:#b3261e; }
+  article { padding:30px 0 50px; }
+  .date { color:var(--muted); font-size:14px; }
+  h1 { font-size:28px; line-height:1.4; margin:6px 0 28px; letter-spacing:-0.6px; }
+  h2 { font-size:19px; margin:40px 0 12px; }
+  h2.hot { color:var(--accent); }
+  h2.calm { color:var(--calm); }
+  p { margin:0 0 18px; font-size:17px; }
+  .box { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--calm); border-radius:10px; padding:18px 20px; }
+  .box ol { margin:0; padding-left:20px; }
+  .box li { margin-bottom:10px; font-size:16px; }
+  .box li.pick { background:#fdf0ea; border-radius:8px; padding:8px 10px; margin-left:-10px; }
+  .box li.pick b { color:var(--accent); }
+  .mypick { margin-top:18px; background:#fdf0ea; border:1px solid #f3c9b6; border-radius:10px; padding:16px 20px; }
+  .mypick .tag { display:inline-block; background:var(--accent); color:#fff; font-size:13px; font-weight:700; border-radius:20px; padding:2px 10px; margin-bottom:8px; }
+  .mypick p { margin:0; font-size:16px; }
+  .toon { width:100%; height:auto; display:block; border-radius:14px; margin:0 0 10px; }
+  .quote { margin:34px 0 6px; text-align:center; padding:26px 20px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  .quote .han { font-size:26px; font-weight:700; letter-spacing:4px; margin:0 0 6px; }
+  .quote .read { color:var(--muted); font-size:15px; margin:0 0 12px; }
+  .quote .mean { font-size:18px; margin:0 0 8px; }
+  .quote .src { color:var(--muted); font-size:13px; margin:0; }
+  .quote .story { text-align:left; font-size:16px; color:var(--ink); background:#fffdf9; border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin:14px 0 10px; line-height:1.8; }
+  .comments { margin:40px 0 0; padding-top:26px; border-top:2px solid var(--line); }
+  .cm-title { font-size:19px; margin:0 0 4px; color:var(--ink); }
+  .cm-sub { color:var(--muted); font-size:15px; margin:0 0 16px; }
+  .cm-row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .comments input, .comments textarea { width:100%; box-sizing:border-box; font:inherit; font-size:16px; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:#fff; }
+  .cm-row input { flex:1; min-width:180px; width:auto; }
+  .cm-form { display:grid; gap:8px; }
+  .cm-btn { font:inherit; font-size:15px; font-weight:700; background:var(--accent); color:#fff; border:0; border-radius:10px; padding:10px 16px; cursor:pointer; }
+  .cm-google { background:#fff; color:var(--ink); border:1px solid var(--line); width:100%; }
+  .cm-or { text-align:center; color:var(--muted); font-size:13px; margin:8px 0; }
+  .cm-link { background:none; border:0; color:var(--muted); font:inherit; font-size:14px; cursor:pointer; text-decoration:underline; }
+  .cm-hint { color:var(--muted); font-size:13px; margin:8px 0 0; }
+  .cm-list { list-style:none; padding:0; margin:8px 0 0; }
+  .cm-item { background:#fff; border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin-bottom:10px; }
+  .cm-item p { margin:4px 0 0; font-size:16px; }
+  .cm-meta { display:flex; gap:10px; align-items:center; font-size:14px; }
+  .cm-meta span { color:var(--muted); font-size:13px; }
+  .cm-del { margin-left:auto; background:none; border:0; color:var(--muted); font-size:13px; cursor:pointer; }
+  .cm-empty { color:var(--muted); font-size:15px; }
+  .cm-btn:active { transform:scale(.97); }
+  .cm-btn:disabled { background:#c9bdb3; cursor:default; transform:none; }
+  .cm-ok { background:#eef7f2; border:1px solid #b9dcc8; color:#2f6b55; border-radius:10px; padding:12px 14px; font-size:14px; }
+  .cm-err { background:#fdf0ea; border:1px solid #f3c9b6; color:#b3261e; border-radius:10px; padding:12px 14px; font-size:14px; }
+  .subscribe { margin:30px 0 0; background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px; }
+  .sb-title { margin:0 0 4px; font-size:18px; }
+  .sb-sub { margin:0 0 12px; color:var(--muted); font-size:15px; }
+  .sb-consent { display:flex; gap:8px; align-items:flex-start; margin-top:10px; font-size:13px; color:var(--muted); }
+  .sb-consent input { width:auto; margin-top:3px; }
+  .subscribe input[type=email] { flex:1; min-width:180px; font:inherit; font-size:16px; padding:10px 12px; border:1px solid var(--line); border-radius:10px; }
+  .cm-more { text-align:center; list-style:none; }
+  .cm-more button { font:inherit; font-size:15px; background:#fff; border:1px solid var(--line); border-radius:10px; padding:10px 18px; cursor:pointer; color:var(--ink); }
+  .cm-order { color:var(--muted); font-size:13px; margin:22px 0 0; }
+  .back { display:inline-block; margin-top:30px; color:var(--muted); text-decoration:none; }
+  footer { border-top:1px solid var(--line); padding:22px 0 36px; color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="/">boo<span>gl</span></a></div></header>
+
+<article>
+  <div class="wrap">
+    <div class="date">2026년 12월 20일 · 일요일</div>
+    <h1>화내봤자 나만 손해</h1>
+
+    <!--TOON-->
+
+    <h2 class="hot">부글</h2>
+    <p>화를 내서 일이 좋아진다면, 나는 얼마든지 화를 내겠다. 그런데 지금까지 살아 보니 화를 내서 좋아진 일이 거의 없다.</p>
+    <p>화를 내면 그 순간은 시원하다. 하지만 상대는 내 말의 내용이 아니라 내 목소리 크기만 기억한다. 분위기는 싸해지고, 관계는 금이 가고, 나중에 사과할 일만 하나 더 생긴다. 하루 종일 그 장면이 머릿속에서 돌아가고, 밤에는 잠도 잘 안 온다.</p>
+    <p>결국 계산해 보면 늘 똑같다. 상대는 그대로고, 상처받고 지치는 건 나다. 화내봤자 나만 손해다.</p>
+
+    <h2 class="calm">삭임</h2>
+    <p>그렇다고 무조건 꾹 참으라는 건 아니다. 참기만 하면 속에서 곪는다. 화는 덜 내고, 할 말은 하면서, 내 손해는 줄이는 방법들을 모아 봤다.</p>
+    <div class="box">
+      <ol>
+        <li><b>화내기 전에 한 번만 계산하기.</b> "지금 화를 내면 뭐가 좋아지지?" 이 질문 하나만 던져 본다. 답이 바로 안 나오면, 대부분 좋아질 게 없다는 뜻이다.</li>
+        <li><b>원하는 결과부터 떠올리기.</b> 내가 진짜 원하는 건 상대를 이기는 게 아니라 문제가 해결되는 것이다. 결과를 먼저 생각하면, 소리보다 더 효과적인 방법이 보인다.</li>
+        <li><b>화는 빼고 할 말은 하기.</b> 화를 내지 않는다고 말을 삼키라는 게 아니다. "나는 이게 불편했다, 앞으로는 이렇게 해 줬으면 한다." 차분하게 말하면 오히려 내 말이 더 잘 들린다.</li>
+        <li><b>답은 하루 묵혀서 하기.</b> 화가 난 상태에서 쓴 메시지나 메일은 바로 보내지 않는다. 하루 지나서 다시 읽으면 반은 지우게 된다. 그 반이 내가 아낀 손해다.</li>
+        <li><b>손해 목록을 적어 두기.</b> 예전에 화를 내서 잃은 것들, 예를 들어 관계, 신뢰, 잠, 건강을 한 번 적어 본다. 다음에 욱할 때 그 목록이 브레이크가 되어 준다.</li>
+      </ol>
+    </div>
+
+    <div class="quote">
+      <p class="han">百忍</p>
+      <p class="read"><b>백인(百忍)</b><br><span style="font-size:13px">百 일백 백 · 忍 참을 인</span></p>
+      <p class="mean">참을 인(忍) 자를 백 번 쓰다.</p>
+      <p class="story">당나라 때 장공예라는 사람의 집안은 아홉 대가 한 지붕 아래 모여 살면서도 다툼 없이 화목하기로 이름이 났다. 소문을 들은 황제 고종이 직접 그 집을 찾아와 물었다. "이 많은 식구가 어떻게 이렇게 사이좋게 살 수 있소?"<br><br>장공예는 아무 말 없이 붓을 들어 종이에 글자 하나를 쓰기 시작했다. 참을 인(忍). 그는 그 한 글자를 백 번 넘게 써서 황제에게 바쳤다. 감동한 황제는 비단을 상으로 내렸다고 한다.<br><br>화를 낼 이유는 매일 생긴다. 그래도 한 번 참을 때마다, 나와 내 사람들이 지켜진다. 참는 건 지는 게 아니라, 내 손해를 막는 일이다.</p>
+      <p class="src">— 『구당서』 효우열전</p>
+    </div>
+
+    <section id="comments" class="comments" data-post="005"></section>
+
+    <section class="subscribe"></section>
+
+    <a class="back" href="/">← 목록으로</a>
+  </div>
+</article>
+
+<footer><div class="wrap">© 2026 boogl. 오늘도 부글부글, 그래도 삭이기.</div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/js/config.js"></script>
+<script src="/js/comments.js"></script>
+</body>
+</html>
