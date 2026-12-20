@@ -20,20 +20,38 @@
         <p class="cm-hint" id="cm-hint">링크, 연락처, 욕설이 들어간 글은 자동으로 막힙니다.</p>
       </form>
       <ul id="cm-list" class="cm-list"><li class="cm-empty">불러오는 중…</li></ul>`;
+    box.querySelector(".cm-list").before(Object.assign(document.createElement("p"), { className: "cm-order", textContent: "최근 공감부터 보여 드립니다." }));
     const listEl = document.getElementById("cm-list");
     const hint = document.getElementById("cm-hint");
 
-    async function load() {
+    const PAGE = 20;
+    let shown = 0, total = 0;
+    const fmt = c => {
+      const d = new Date(c.created_at);
+      const date = `${d.getFullYear()}.${String(d.getMonth()+1).padStart(2,"0")}.${String(d.getDate()).padStart(2,"0")}`;
+      return `<li class="cm-item"><div class="cm-meta"><b>${esc(c.nickname)}</b><span>${date}</span></div><p>${esc(c.body)}</p></li>`;
+    };
+    async function load(more) {
       if (!sb) { listEl.innerHTML = '<li class="cm-empty">댓글 기능을 준비하고 있습니다.</li>'; return; }
-      const { data, error } = await sb.from("comments").select("id, created_at, nickname, body")
-        .eq("post_slug", slug).order("created_at", { ascending: true }).limit(200);
+      if (!more) shown = 0;
+      const { data, error, count } = await sb.from("comments").select("id, created_at, nickname, body", { count: "exact" })
+        .eq("post_slug", slug).order("created_at", { ascending: false }).range(shown, shown + PAGE - 1);
       if (error) { listEl.innerHTML = '<li class="cm-empty">댓글을 불러오지 못했습니다.</li>'; return; }
-      if (!data.length) { listEl.innerHTML = '<li class="cm-empty">첫 공감을 남겨 주세요.</li>'; return; }
-      listEl.innerHTML = data.map(c => {
-        const d = new Date(c.created_at);
-        const date = `${d.getFullYear()}.${String(d.getMonth()+1).padStart(2,"0")}.${String(d.getDate()).padStart(2,"0")}`;
-        return `<li class="cm-item"><div class="cm-meta"><b>${esc(c.nickname)}</b><span>${date}</span></div><p>${esc(c.body)}</p></li>`;
-      }).join("");
+      total = count || 0;
+      const old = listEl.querySelector(".cm-more"); if (old) old.remove();
+      if (!more) listEl.innerHTML = "";
+      if (!total) { listEl.innerHTML = '<li class="cm-empty">첫 공감을 남겨 주세요.</li>'; setCount(); return; }
+      listEl.insertAdjacentHTML("beforeend", data.map(fmt).join(""));
+      shown += data.length;
+      if (shown < total) {
+        listEl.insertAdjacentHTML("beforeend", `<li class="cm-more"><button type="button">이전 공감 더 보기 (${total - shown}개)</button></li>`);
+        listEl.querySelector(".cm-more button").onclick = () => load(true);
+      }
+      setCount();
+    }
+    function setCount() {
+      const t = box.querySelector(".cm-title");
+      t.textContent = total ? `한 줄 공감 ${total}` : "한 줄 공감";
     }
 
     document.getElementById("cm-form").onsubmit = async e => {
