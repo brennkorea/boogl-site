@@ -64,6 +64,7 @@
   .thumb { width:92px; height:92px; object-fit:cover; border-radius:10px; flex:none; background:#eee; }
   .pbody { display:block; min-width:0; }
   .post b { font-size:17px !important; }
+  .rec { display:inline-block; margin-left:6px; font-size:11px; font-weight:700; color:var(--accent); border:1px solid var(--accent); border-radius:20px; padding:0 7px; line-height:18px; vertical-align:1px; }
   footer { border-top:1px solid var(--line); padding:22px 0 36px; color:var(--muted); font-size:13px; }
 </style>
 </head>
@@ -77,20 +78,6 @@
     <div class="wrap">
       <h1>오늘도 속이 <em>부글부글</em>.<br>그래도 잘 삭이고 갑니다.</h1>
       <p>살면서 하루하루 일희일비하는 순간들을 적고, 그 화를 어떻게 삭였는지 기록합니다.<br>비슷한 날을 보내는 누군가에게 작은 공감이 되길 바랍니다.</p>
-    </div>
-  </section>
-
-  <section class="feat">
-    <div class="wrap">
-      <h2>추천 글</h2>
-      <a class="feat-card" href="/posts/005.html">
-        <img src="/posts/005-cartoon.jpg" alt="화내봤자 나만 손해 만화">
-        <span class="feat-body"><b>화내봤자 나만 손해</b><span>화를 내서 좋아진다면 내겠지만, 대부분은 나만 손해다. 화는 빼고 할 말은 하는 법.</span><em>읽어 보기 →</em></span>
-      </a>
-      <a class="feat-card" href="/posts/006.html" style="margin-top:14px">
-        <img src="/posts/006-cartoon.jpg" alt="찰나를 함께 사는 사람 만화" onerror="this.remove()">
-        <span class="feat-body"><b>찰나를 함께 사는 사람</b><span>함께할 날은 길어야 1만 일 남짓. 가장 가까운 사람에게 화내지 않는 법.</span><em>읽어 보기 →</em></span>
-      </a>
     </div>
   </section>
 
@@ -116,11 +103,11 @@
       <h2>최근 글</h2>
       <a class="post" href="/posts/006.html">
         <img class="thumb" src="/posts/006-cartoon.jpg" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
-        <span class="pbody"><span class="pdate">2026.12.20</span><b>찰나를 함께 사는 사람</b><span class="pdesc">부부가 함께하는 날은 인생 전체로 보면 찰나다. 그 짧은 날을 화내며 보내지 말자.</span></span>
+        <span class="pbody"><span class="pdate">2026.12.20</span><span class="rec">추천</span><b>찰나를 함께 사는 사람</b><span class="pdesc">부부가 함께하는 날은 인생 전체로 보면 찰나다. 그 짧은 날을 화내며 보내지 말자.</span></span>
       </a>
       <a class="post" href="/posts/005.html">
         <img class="thumb" src="/posts/005-cartoon.jpg" alt="" loading="lazy">
-        <span class="pbody"><span class="pdate">2026.12.20</span><b>화내봤자 나만 손해</b><span class="pdesc">화를 내서 좋아진다면 내겠지만, 대부분은 나만 손해다. 화를 내기 전에 따져 보는 법.</span></span>
+        <span class="pbody"><span class="pdate">2026.12.20</span><span class="rec">추천</span><b>화내봤자 나만 손해</b><span class="pdesc">화를 내서 좋아진다면 내겠지만, 대부분은 나만 손해다. 화를 내기 전에 따져 보는 법.</span></span>
       </a>
       <a class="post" href="/posts/004.html">
         <img class="thumb" src="/posts/004-cartoon.jpg" alt="" loading="lazy">
