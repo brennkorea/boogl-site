@@ -32,6 +32,18 @@
   .post b { display:block; font-size:18px; margin:2px 0 4px; }
   .pdate { color:var(--muted); font-size:13px; }
   .pdesc { color:var(--muted); font-size:15px; }
+  .cm-row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .cm-btn { font:inherit; font-size:15px; font-weight:700; background:var(--accent); color:#fff; border:0; border-radius:10px; padding:10px 16px; cursor:pointer; }
+  .cm-btn:disabled { background:#c9bdb3; }
+  .cm-hint { color:var(--muted); font-size:13px; margin:8px 0 0; }
+  .cm-ok { background:#eef7f2; border:1px solid #b9dcc8; color:#2f6b55; border-radius:10px; padding:12px 14px; font-size:14px; }
+  .cm-err { background:#fdf0ea; border:1px solid #f3c9b6; color:#b3261e; border-radius:10px; padding:12px 14px; font-size:14px; }
+  .subscribe { margin:30px 0 0; background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px; }
+  .sb-title { margin:0 0 4px; font-size:18px; }
+  .sb-sub { margin:0 0 12px; color:var(--muted); font-size:15px; }
+  .sb-consent { display:flex; gap:8px; align-items:flex-start; margin-top:10px; font-size:13px; color:var(--muted); }
+  .sb-consent input { width:auto; margin-top:3px; }
+  .subscribe input[type=email] { flex:1; min-width:180px; font:inherit; font-size:16px; padding:10px 12px; border:1px solid var(--line); border-radius:10px; }
   footer { border-top:1px solid var(--line); padding:22px 0 36px; color:var(--muted); font-size:13px; }
 </style>
 </head>
@@ -76,6 +88,7 @@
         <b>토요일 오후에 날아온 "검토해 보세요"</b>
         <span class="pdesc">고객은 관심 없는 자료를 세일즈에 쓰라는 윗사람. 메일 한 통에 부글부글했던 날.</span>
       </a>
+      <section class="subscribe"></section>
     </div>
   </section>
 </main>
@@ -85,10 +98,6 @@
 </footer>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="/js/config.js"></script>
-<script>
-(function(){var c=window.BOOGL_CONFIG||{};if(!c.SUPABASE_URL||!window.supabase)return;
-var sb=window.supabase.createClient(c.SUPABASE_URL,c.SUPABASE_KEY);
-if(/access_token|code=/.test(location.hash+location.search)){sb.auth.getSession().then(function(){var t=document.createElement("div");t.textContent="로그인되었습니다. 글 아래 한 줄 공감에 남겨 주세요.";t.style.cssText="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#2f6b55;color:#fff;padding:12px 18px;border-radius:12px;font-size:15px;z-index:9";document.body.appendChild(t);history.replaceState(null,"",location.pathname);setTimeout(function(){t.remove()},5000);});}})();
-</script>
+<script src="/js/comments.js"></script>
 </body>
 </html>

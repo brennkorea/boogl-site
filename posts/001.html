@@ -59,6 +59,12 @@
   .cm-btn:disabled { background:#c9bdb3; cursor:default; transform:none; }
   .cm-ok { background:#eef7f2; border:1px solid #b9dcc8; color:#2f6b55; border-radius:10px; padding:12px 14px; font-size:14px; }
   .cm-err { background:#fdf0ea; border:1px solid #f3c9b6; color:#b3261e; border-radius:10px; padding:12px 14px; font-size:14px; }
+  .subscribe { margin:30px 0 0; background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px; }
+  .sb-title { margin:0 0 4px; font-size:18px; }
+  .sb-sub { margin:0 0 12px; color:var(--muted); font-size:15px; }
+  .sb-consent { display:flex; gap:8px; align-items:flex-start; margin-top:10px; font-size:13px; color:var(--muted); }
+  .sb-consent input { width:auto; margin-top:3px; }
+  .subscribe input[type=email] { flex:1; min-width:180px; font:inherit; font-size:16px; padding:10px 12px; border:1px solid var(--line); border-radius:10px; }
   .back { display:inline-block; margin-top:30px; color:var(--muted); text-decoration:none; }
   footer { border-top:1px solid var(--line); padding:22px 0 36px; color:var(--muted); font-size:13px; }
 </style>
@@ -105,6 +111,8 @@
     </div>
 
     <section id="comments" class="comments" data-post="001"></section>
+
+    <section class="subscribe"></section>
 
     <a class="back" href="/">← 목록으로</a>
   </div>
