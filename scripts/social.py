@@ -133,7 +133,8 @@ def post_instagram(img, caption):
 def post_threads(img, text):
     if len(text) > 500:
         raise SystemExit(f"스레드 글이 500자를 넘습니다 ({len(text)}자)")
-    uid, tok = os.environ["THREADS_USER_ID"], os.environ["THREADS_ACCESS_TOKEN"]
+    tok = os.environ["THREADS_ACCESS_TOKEN"]
+    uid = os.environ.get("THREADS_USER_ID") or http("GET", f"https://graph.threads.net/v1.0/me?fields=id&access_token={tok}")["id"]
     base = f"https://graph.threads.net/v1.0/{uid}"
     c = http("POST", f"{base}/threads", {"media_type": "IMAGE", "image_url": img, "text": text,
                                          "is_made_with_ai": "true", "access_token": tok}, form=True)
