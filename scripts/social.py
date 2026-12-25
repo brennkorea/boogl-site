@@ -144,13 +144,14 @@ def post_threads(img, text):
 def cmd_post():
     for f, d in entries():
         slug = d["slug"]
-        if d.get("instagram_id") and d.get("threads_id"):
+        use_ig = bool(os.environ.get("IG_ACCESS_TOKEN"))
+        if d.get("threads_id") and (d.get("instagram_id") or not use_ig):
             continue
         if not os.path.exists(img_path(slug)):
             continue
         img = f"{SITE}/posts/{slug}-cartoon.jpg"
         wait_public(img)
-        if not d.get("instagram_id"):
+        if use_ig and not d.get("instagram_id"):
             d["instagram_id"] = post_instagram(img, d["instagram"])
             save(f, d)
             print("인스타 발행:", slug)
@@ -163,14 +164,18 @@ def cmd_post():
 
 
 def cmd_refresh():
-    ig = http("GET", "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token="
-              + os.environ["IG_ACCESS_TOKEN"])
+    ig = None
+    if os.environ.get("IG_ACCESS_TOKEN"):
+        ig = http("GET", "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token="
+                  + os.environ["IG_ACCESS_TOKEN"])
     th = http("GET", "https://graph.threads.net/refresh_access_token?grant_type=th_refresh_token&access_token="
               + os.environ["THREADS_ACCESS_TOKEN"])
     out = os.environ.get("GITHUB_OUTPUT")
     if out:
         with open(out, "a") as fh:
-            fh.write(f"ig={ig['access_token']}\nth={th['access_token']}\n")
+            if ig:
+                fh.write(f"ig={ig['access_token']}\n")
+            fh.write(f"th={th['access_token']}\n")
     print("토큰 연장 완료")
 
 

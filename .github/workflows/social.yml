@@ -47,7 +47,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
-          gh secret set IG_ACCESS_TOKEN --body "${{ steps.r.outputs.ig }}"
+          if [ -n "${{ steps.r.outputs.ig }}" ]; then gh secret set IG_ACCESS_TOKEN --body "${{ steps.r.outputs.ig }}"; fi
           gh secret set THREADS_ACCESS_TOKEN --body "${{ steps.r.outputs.th }}"
       - name: commit
         if: steps.t.outputs.task != 'refresh'
