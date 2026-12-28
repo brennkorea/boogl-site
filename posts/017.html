@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>폰 보며 걸어와 놓고 나를 째려본다 | boogl</title>
+<meta name="description" content="휴대폰만 보며 내 쪽으로 걸어오다 부딪힐 뻔하면, 오히려 나를 째려본다. 멀리서부터 피해 왔는데도. 길 위의 억울함을 삭이는 법.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=Gaegu:wght@700&display=swap">
+<link rel="canonical" href="https://boogl.kr/posts/017.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="boogl">
+<meta property="og:title" content="폰 보며 걸어와 놓고 나를 째려본다 | boogl">
+<meta property="og:description" content="휴대폰만 보며 내 쪽으로 걸어오다 부딪힐 뻔하면, 오히려 나를 째려본다. 멀리서부터 피해 왔는데도. 길 위의 억울함을 삭이는 법.">
+<meta property="og:url" content="https://boogl.kr/posts/017.html">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { --bg:#faf7f2; --ink:#2b2622; --muted:#7a6f66; --accent:#d9572b; --calm:#3f7d74; --line:#ebe4da; --card:#fff; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif; background:var(--bg); color:var(--ink); line-height:1.85; }
+  .wrap { max-width:680px; margin:0 auto; padding:0 22px; }
+  header { padding:28px 0 10px; }
+  .logo { font-size:24px; font-weight:800; color:#d9572b; text-decoration:none; }
+  .logo span { color:#b3261e; }
+  article { padding:30px 0 50px; }
+  .date { color:var(--muted); font-size:14px; }
+  h1 { font-size:28px; line-height:1.4; margin:6px 0 28px; letter-spacing:-0.6px; }
+  h2 { font-size:19px; margin:40px 0 12px; }
+  h2.hot { color:var(--accent); }
+  h2.calm { color:var(--calm); }
+  p { margin:0 0 18px; font-size:17px; }
+  .box { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--calm); border-radius:10px; padding:18px 20px; }
+  .box ol { margin:0; padding-left:20px; }
+  .box li { margin-bottom:10px; font-size:16px; }
+  .box li.pick { background:#fdf0ea; border-radius:8px; padding:8px 10px; margin-left:-10px; }
+  .box li.pick b { color:var(--accent); }
+  .mypick { margin-top:18px; background:#fdf0ea; border:1px solid #f3c9b6; border-radius:10px; padding:16px 20px; }
+  .mypick .tag { display:inline-block; background:var(--accent); color:#fff; font-size:13px; font-weight:700; border-radius:20px; padding:2px 10px; margin-bottom:8px; }
+  .mypick p { margin:0; font-size:16px; }
+  .toon { width:100%; height:auto; display:block; border-radius:14px; margin:0 0 10px; }
+  .quote { margin:34px 0 6px; text-align:center; padding:26px 20px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  .quote .han { font-size:26px; font-weight:700; letter-spacing:4px; margin:0 0 6px; }
+  .quote .read { color:var(--muted); font-size:15px; margin:0 0 12px; }
+  .quote .mean { font-size:18px; margin:0 0 8px; }
+  .quote .src { color:var(--muted); font-size:13px; margin:0; }
+  .quote .story { text-align:left; font-size:16px; color:var(--ink); background:#fffdf9; border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin:14px 0 10px; line-height:1.8; }
+  .comments { margin:40px 0 0; padding-top:26px; border-top:2px solid var(--line); }
+  .cm-title { font-size:19px; margin:0 0 4px; color:var(--ink); }
+  .cm-sub { color:var(--muted); font-size:15px; margin:0 0 16px; }
+  .cm-row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .comments input, .comments textarea { width:100%; box-sizing:border-box; font:inherit; font-size:16px; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:#fff; }
+  .cm-row input { flex:1; min-width:180px; width:auto; }
+  .cm-form { display:grid; gap:8px; }
+  .cm-btn { font:inherit; font-size:15px; font-weight:700; background:var(--accent); color:#fff; border:0; border-radius:10px; padding:10px 16px; cursor:pointer; }
+  .cm-google { background:#fff; color:var(--ink); border:1px solid var(--line); width:100%; }
+  .cm-or { text-align:center; color:var(--muted); font-size:13px; margin:8px 0; }
+  .cm-link { background:none; border:0; color:var(--muted); font:inherit; font-size:14px; cursor:pointer; text-decoration:underline; }
+  .cm-hint { color:var(--muted); font-size:13px; margin:8px 0 0; }
+  .cm-list { list-style:none; padding:0; margin:8px 0 0; }
+  .cm-item { background:#fff; border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin-bottom:10px; }
+  .cm-item p { margin:4px 0 0; font-size:16px; }
+  .cm-meta { display:flex; gap:10px; align-items:center; font-size:14px; }
+  .cm-meta span { color:var(--muted); font-size:13px; }
+  .cm-del { margin-left:auto; background:none; border:0; color:var(--muted); font-size:13px; cursor:pointer; }
+  .cm-empty { color:var(--muted); font-size:15px; }
+  .cm-btn:active { transform:scale(.97); }
+  .cm-btn:disabled { background:#c9bdb3; cursor:default; transform:none; }
+  .cm-ok { background:#eef7f2; border:1px solid #b9dcc8; color:#2f6b55; border-radius:10px; padding:12px 14px; font-size:14px; }
+  .cm-err { background:#fdf0ea; border:1px solid #f3c9b6; color:#b3261e; border-radius:10px; padding:12px 14px; font-size:14px; }
+  .subscribe { margin:30px 0 0; background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px; }
+  .sb-title { margin:0 0 4px; font-size:18px; }
+  .sb-sub { margin:0 0 12px; color:var(--muted); font-size:15px; }
+  .sb-consent { display:flex; gap:8px; align-items:flex-start; margin-top:10px; font-size:13px; color:var(--muted); }
+  .sb-consent input { width:auto; margin-top:3px; }
+  .subscribe input[type=email] { flex:1; min-width:180px; font:inherit; font-size:16px; padding:10px 12px; border:1px solid var(--line); border-radius:10px; }
+  .cm-more { text-align:center; list-style:none; }
+  .cm-more button { font:inherit; font-size:15px; background:#fff; border:1px solid var(--line); border-radius:10px; padding:10px 18px; cursor:pointer; color:var(--ink); }
+  .cm-order { color:var(--muted); font-size:13px; margin:22px 0 0; }
+  .back { display:inline-block; margin-top:30px; color:var(--muted); text-decoration:none; }
+  footer { border-top:1px solid var(--line); padding:22px 0 36px; color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="/">boo<span>gl</span></a></div></header>
+
+<article>
+  <div class="wrap">
+    <div class="date">2026년 12월 28일 · 월요일</div>
+    <h1>폰 보며 걸어와 놓고 나를 째려본다</h1>
+
+    <h2 class="hot">부글</h2>
+    <p>길을 걷다 보면 꼭 마주친다. 맞은편에서 휴대폰만 내려다보며 걸어오는 사람. 젊은 사람이든 나이 든 사람이든 상관없다. 고개를 숙인 채 화면에 빠져서, 앞은 보지 않는다.</p>
+    <p>나는 멀리서부터 봤다. 그래서 미리 한쪽으로 비켜서 걸었다. 그런데 그 사람이 자꾸 내 쪽으로 온다. 자기 쪽으로 가면 될 걸, 화면을 보느라 비스듬히 내 앞으로 들어온다. 결국 부딪힐 뻔한 순간, 그 사람이 고개를 든다.</p>
+    <p>그리고 나를 째려본다. 마치 내가 자기 길을 막았다는 듯이. 나는 멀리서부터 피해 왔는데. 앞을 안 본 건 자기인데. 그 눈빛 한 번에 속이 확 뒤집힌다.</p>
+    <p>잘못은 저쪽이 했는데 눈치는 내가 받는다. 그게 제일 억울하다.</p>
+
+    <h2 class="calm">삭임</h2>
+    <p>폰을 보며 걸어오다 나를 째려보는 사람 앞에서, 사람들이 많이 쓰는 방법들을 모았다. 그리고 그중에서 가장 확실한 방법을 따로 짚었다.</p>
+    <div class="box">
+      <ol>
+        <li class="pick"><b>가까워지면 그 자리에 멈춰 서기.</b> 폰을 보는 사람은 앞을 흘끔흘끔 보며 움직이는 것만 피한다. 내가 계속 움직이면 서로 같은 쪽으로 피하다 더 엉킨다. 몇 걸음 앞에서 그냥 멈춰 서면, 상대는 서 있는 나를 장애물처럼 알아서 돌아간다. 혹시 부딪혀도 누가 앞을 안 봤는지는 분명하다.</li>
+        <li><b>오른쪽으로 걷는 습관 들이기.</b> 맞은편에서 오는 사람과 늘 같은 쪽으로 비키면 엉킬 일이 줄어든다. 내 쪽에서 원칙을 하나 정해 두면, 매번 어느 쪽으로 피할지 고민하지 않아도 된다.</li>
+        <li><b>째려봐도 눈 돌리기.</b> 그 눈빛을 받아치면 길 위의 기 싸움이 된다. 다시 볼 일 없는 사람이다. 시선을 앞으로 두고 그냥 지나간다.</li>
+        <li><b>부딪혔으면 "괜찮으세요?" 한마디.</b> 잘못은 저쪽이어도 이 한마디면 상황이 거기서 끝난다. 상대가 오히려 머쓱해진다. 따지는 것보다 훨씬 빨리 끝난다.</li>
+        <li><b>나도 걸을 때는 폰 넣기.</b> 생각해 보면 나도 가끔 걸으면서 화면을 본다. 내가 그 사람이 될 수도 있다. 걸을 때만큼은 폰을 주머니에 넣는다. 남에게 화낼 일도, 남에게 화를 살 일도 줄어든다.</li>
+      </ol>
+    </div>
+
+    <div class="mypick">
+      <span class="tag">가장 확실한 방법 · 1번</span>
+      <p>다섯 가지 중 가장 확실한 건 1번, <b>가까워지면 그 자리에 멈춰 서기</b>다.</p>
+      <p style="margin-top:12px">폰을 보며 걷는 사람과 부딪히는 건 대개 둘 다 움직이기 때문이다. 나는 피한다고 옆으로 가는데, 상대도 흘끔 보고 같은 쪽으로 틀면 결국 정면으로 마주친다. 그런데 내가 멈추면 상대 눈에는 움직이지 않는 사람이 보이고, 알아서 비켜 간다.</p>
+      <p style="margin-top:12px">게다가 멈춰 서 있으면 억울할 일이 없다. 서 있는 사람에게 와서 부딪혔다면 누가 앞을 안 봤는지 누구나 안다. 째려볼 명분도 사라진다. 억울함의 뿌리가 "내가 피했는데 내 탓이 된다"는 거라면, 멈춰 서는 건 그 뿌리를 아예 없애는 방법이다.</p>
+    </div>
+
+    <div class="quote">
+      <p class="han">虛舟</p>
+      <p class="read"><b>허주(虛舟)</b><br><span style="font-size:13px">虛 빌 허 · 舟 배 주</span></p>
+      <p class="mean">빈 배.</p>
+      <p class="story">장자가 이런 이야기를 했다. 배를 타고 강을 건너는데, 빈 배 한 척이 떠내려와 내 배에 쿵 부딪혔다. 성질 급한 사람이라도 빈 배에는 화를 내지 않는다. 화를 낼 상대가 없기 때문이다.<br><br>그런데 그 배에 사람이 한 명 타고 있었다면 어떨까. "비켜라! 비키라니까!" 하고 소리를 지른다. 한 번, 두 번, 그래도 안 비키면 세 번째엔 욕이 나온다. 부딪힌 건 똑같은데, 사람이 타 있다는 것만으로 화가 난다.<br><br>폰을 보며 걸어오는 사람도 사실은 빈 배와 같다. 그 순간 그 사람의 마음은 화면 속에 가 있고, 길 위엔 몸만 떠내려오고 있다. 빈 배라고 생각하면, 째려보는 눈빛도 덜 아프다.</p>
+      <p class="src">— 『장자』 산목편</p>
+    </div>
+
+    <section id="comments" class="comments" data-post="017"></section>
+
+    <section class="subscribe"></section>
+
+    <a class="back" href="/">← 목록으로</a>
+  </div>
+</article>
+
+<footer><div class="wrap">© 2026 boogl. 오늘도 부글부글, 그래도 삭이기.</div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/js/config.js"></script>
+<script src="/js/comments.js"></script>
+</body>
+</html>
