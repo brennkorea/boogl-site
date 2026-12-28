@@ -14,8 +14,8 @@ import base64, glob, io, json, os, re, sys, time, urllib.parse, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://boogl.kr"
 MODEL = os.environ.get("GEMINI_IMAGE_MODEL", "gemini-3.1-flash-image")
-STYLE = ("따뜻한 한국 웹툰 스타일, 손그림 수채화 느낌, 부드러운 파스텔 색감, "
-         "가로 4:3 한 컷 그림. 그림 안에 글자는 절대 넣지 마세요. ")
+STYLE = ("사실적인 사진 스타일, 자연광, 일상 다큐멘터리 사진 느낌, 얕은 심도, "
+         "가로 4:3 한 장. 사진 안에 글자·간판 문구·로고는 절대 넣지 마세요. ")
 
 
 def http(method, url, data=None, headers=None, form=False):
