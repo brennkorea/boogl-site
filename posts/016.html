@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>맛집 줄이 길을 막을 때 | boogl</title>
+<meta name="description" content="좁은 길을 꽉 막은 식당 앞 줄. "비켜 주세요"라고 말하기도 귀찮고, 알아서 비켜 주면 좋으련만. 길 위에서 부글거리는 화를 삭이는 법.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=Gaegu:wght@700&display=swap">
+<link rel="canonical" href="https://boogl.kr/posts/016.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="boogl">
+<meta property="og:title" content="맛집 줄이 길을 막을 때 | boogl">
+<meta property="og:description" content="좁은 길을 꽉 막은 식당 앞 줄. "비켜 주세요"라고 말하기도 귀찮고, 알아서 비켜 주면 좋으련만. 길 위에서 부글거리는 화를 삭이는 법.">
+<meta property="og:url" content="https://boogl.kr/posts/016.html">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { --bg:#faf7f2; --ink:#2b2622; --muted:#7a6f66; --accent:#d9572b; --calm:#3f7d74; --line:#ebe4da; --card:#fff; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif; background:var(--bg); color:var(--ink); line-height:1.85; }
+  .wrap { max-width:680px; margin:0 auto; padding:0 22px; }
+  header { padding:28px 0 10px; }
+  .logo { font-size:24px; font-weight:800; color:#d9572b; text-decoration:none; }
+  .logo span { color:#b3261e; }
+  article { padding:30px 0 50px; }
+  .date { color:var(--muted); font-size:14px; }
+  h1 { font-size:28px; line-height:1.4; margin:6px 0 28px; letter-spacing:-0.6px; }
+  h2 { font-size:19px; margin:40px 0 12px; }
+  h2.hot { color:var(--accent); }
+  h2.calm { color:var(--calm); }
+  p { margin:0 0 18px; font-size:17px; }
+  .box { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--calm); border-radius:10px; padding:18px 20px; }
+  .box ol { margin:0; padding-left:20px; }
+  .box li { margin-bottom:10px; font-size:16px; }
+  .box li.pick { background:#fdf0ea; border-radius:8px; padding:8px 10px; margin-left:-10px; }
+  .box li.pick b { color:var(--accent); }
+  .mypick { margin-top:18px; background:#fdf0ea; border:1px solid #f3c9b6; border-radius:10px; padding:16px 20px; }
+  .mypick .tag { display:inline-block; background:var(--accent); color:#fff; font-size:13px; font-weight:700; border-radius:20px; padding:2px 10px; margin-bottom:8px; }
+  .mypick p { margin:0; font-size:16px; }
+  .toon { width:100%; height:auto; display:block; border-radius:14px; margin:0 0 10px; }
+  .quote { margin:34px 0 6px; text-align:center; padding:26px 20px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  .quote .han { font-size:26px; font-weight:700; letter-spacing:4px; margin:0 0 6px; }
+  .quote .read { color:var(--muted); font-size:15px; margin:0 0 12px; }
+  .quote .mean { font-size:18px; margin:0 0 8px; }
+  .quote .src { color:var(--muted); font-size:13px; margin:0; }
+  .quote .story { text-align:left; font-size:16px; color:var(--ink); background:#fffdf9; border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin:14px 0 10px; line-height:1.8; }
+  .comments { margin:40px 0 0; padding-top:26px; border-top:2px solid var(--line); }
+  .cm-title { font-size:19px; margin:0 0 4px; color:var(--ink); }
+  .cm-sub { color:var(--muted); font-size:15px; margin:0 0 16px; }
+  .cm-row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .comments input, .comments textarea { width:100%; box-sizing:border-box; font:inherit; font-size:16px; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:#fff; }
+  .cm-row input { flex:1; min-width:180px; width:auto; }
+  .cm-form { display:grid; gap:8px; }
+  .cm-btn { font:inherit; font-size:15px; font-weight:700; background:var(--accent); color:#fff; border:0; border-radius:10px; padding:10px 16px; cursor:pointer; }
+  .cm-google { background:#fff; color:var(--ink); border:1px solid var(--line); width:100%; }
+  .cm-or { text-align:center; color:var(--muted); font-size:13px; margin:8px 0; }
+  .cm-link { background:none; border:0; color:var(--muted); font:inherit; font-size:14px; cursor:pointer; text-decoration:underline; }
+  .cm-hint { color:var(--muted); font-size:13px; margin:8px 0 0; }
+  .cm-list { list-style:none; padding:0; margin:8px 0 0; }
+  .cm-item { background:#fff; border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin-bottom:10px; }
+  .cm-item p { margin:4px 0 0; font-size:16px; }
+  .cm-meta { display:flex; gap:10px; align-items:center; font-size:14px; }
+  .cm-meta span { color:var(--muted); font-size:13px; }
+  .cm-del { margin-left:auto; background:none; border:0; color:var(--muted); font-size:13px; cursor:pointer; }
+  .cm-empty { color:var(--muted); font-size:15px; }
+  .cm-btn:active { transform:scale(.97); }
+  .cm-btn:disabled { background:#c9bdb3; cursor:default; transform:none; }
+  .cm-ok { background:#eef7f2; border:1px solid #b9dcc8; color:#2f6b55; border-radius:10px; padding:12px 14px; font-size:14px; }
+  .cm-err { background:#fdf0ea; border:1px solid #f3c9b6; color:#b3261e; border-radius:10px; padding:12px 14px; font-size:14px; }
+  .subscribe { margin:30px 0 0; background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px; }
+  .sb-title { margin:0 0 4px; font-size:18px; }
+  .sb-sub { margin:0 0 12px; color:var(--muted); font-size:15px; }
+  .sb-consent { display:flex; gap:8px; align-items:flex-start; margin-top:10px; font-size:13px; color:var(--muted); }
+  .sb-consent input { width:auto; margin-top:3px; }
+  .subscribe input[type=email] { flex:1; min-width:180px; font:inherit; font-size:16px; padding:10px 12px; border:1px solid var(--line); border-radius:10px; }
+  .cm-more { text-align:center; list-style:none; }
+  .cm-more button { font:inherit; font-size:15px; background:#fff; border:1px solid var(--line); border-radius:10px; padding:10px 18px; cursor:pointer; color:var(--ink); }
+  .cm-order { color:var(--muted); font-size:13px; margin:22px 0 0; }
+  .back { display:inline-block; margin-top:30px; color:var(--muted); text-decoration:none; }
+  footer { border-top:1px solid var(--line); padding:22px 0 36px; color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="/">boo<span>gl</span></a></div></header>
+
+<article>
+  <div class="wrap">
+    <div class="date">2026년 12월 28일 · 월요일</div>
+    <h1>맛집 줄이 길을 막을 때</h1>
+
+    <h2 class="hot">부글</h2>
+    <p>점심시간, 좁은 골목길을 걷고 있었다. 앞을 보니 식당 앞에 사람들이 줄을 서 있다. 그런데 그 줄이 길을 가로질러 쭉 늘어서 있다. 사람 하나 겨우 지나갈 틈도 없다.</p>
+    <p>줄 선 사람들은 휴대폰을 보거나 일행과 이야기 중이다. 뒤에서 누가 오는지 아무도 신경 쓰지 않는다. 오히려 당당하다. 자기들은 줄을 서 있는 거니까 당연하다는 듯이.</p>
+    <p>"좀 비켜 주세요." 이 한마디를 하면 되는데, 그게 귀찮다. 아니, 그 말을 내가 왜 해야 하나 싶다. 조금만 생각이 있으면 한쪽으로 붙어 서면 될 텐데. 길도 좁은데, 남이 지나간다는 생각은 왜 못 할까.</p>
+    <p>별것 아닌 일인데 속이 부글거린다. 밥 먹으러 나왔다가 기분부터 상한다.</p>
+
+    <h2 class="calm">삭임</h2>
+    <p>길을 막은 줄 앞에서 사람들이 많이 쓰는 방법들을 모았다. 그리고 그중에서 가장 확실하게 풀리는 방법을 따로 짚었다.</p>
+    <div class="box">
+      <ol>
+        <li class="pick"><b>가볍게 "잠깐 지나갈게요."</b> "비켜 주세요"는 따지는 말처럼 들리지만, "잠깐 지나갈게요"는 알려 주는 말이다. 웃으며 한마디 하면 대부분은 "아, 죄송해요" 하고 바로 비켜선다. 말하기 전에 쌓였던 짜증이 그 순간 같이 풀린다.</li>
+        <li><b>몰라서 그렇다고 보기.</b> 줄 선 사람들은 대개 일부러 막은 게 아니다. 휴대폰을 보거나 대화하느라 뒤에 누가 오는지 모를 뿐이다. 무례해서가 아니라 몰라서라고 생각하면, 화가 한 단계 내려간다.</li>
+        <li><b>그냥 돌아가기.</b> 줄이 길고 사람이 많으면 옆 골목으로 돌아간다. 대부분 1~2분 차이다. 그 1~2분 때문에 하루 기분을 망칠 이유는 없다.</li>
+        <li><b>반복되면 가게에 한마디.</b> 매일 다니는 길을 같은 가게 줄이 막는다면, 가게에 "줄을 한쪽으로 세워 주시면 좋겠어요"라고 부탁한다. 손님들에게 일일이 말하는 것보다 한 번에 해결된다.</li>
+        <li><b>몇 초와 하루를 비교하기.</b> 길이 막힌 건 몇 초다. 그 몇 초 때문에 점심 내내 기분이 상하면, 손해 보는 건 줄 선 사람이 아니라 나다.</li>
+      </ol>
+    </div>
+
+    <div class="mypick">
+      <span class="tag">가장 확실하게 풀리는 방법 · 1번</span>
+      <p>다섯 가지 중 가장 확실한 건 1번, <b>가볍게 "잠깐 지나갈게요"</b>다.</p>
+      <p style="margin-top:12px">이유는 간단하다. 2번부터 5번은 화를 참거나 피하는 방법이다. 길은 여전히 막혀 있고, 짜증은 속에 남는다. 하지만 1번은 몇 초 만에 길도 열리고 화도 풀린다. 상대는 대부분 몰라서 막고 있었던 거라, 알려 주면 바로 비켜선다.</p>
+      <p style="margin-top:12px">말하기 귀찮은 건, 말하면 싸움이 될 것 같아서다. 그래서 따지는 말 대신 알려 주는 말을 고르면 된다. "비켜 주세요" 대신 "잠깐 지나갈게요." 말투 하나로 귀찮은 일이 아무 일도 아닌 일이 된다.</p>
+    </div>
+
+    <div class="quote">
+      <p class="han">易地思之</p>
+      <p class="read"><b>역지사지(易地思之)</b><br><span style="font-size:13px">易 바꿀 역 · 地 땅 지 · 思 생각 사 · 之 어조사 지</span></p>
+      <p class="mean">처지를 바꾸어 생각한다.</p>
+      <p class="story">중국 고대의 성군 우임금과 농사의 신 후직은 태평한 시절에 백성을 위해 일하느라, 자기 집 앞을 세 번이나 지나면서도 들어가지 않았다. 반면 공자의 제자 안회는 어지러운 시절에 누추한 골목에서 밥 한 그릇, 물 한 바가지로 살면서도 즐거워했다. 공자는 이 셋을 모두 어질다고 칭찬했다.<br><br>사람들이 어떻게 그렇게 다른 삶이 모두 옳을 수 있냐고 묻자, 맹자가 답했다. "우와 후직과 안회는 같은 길을 걸었다. 처지가 바뀌었다면, 모두 서로처럼 했을 것이다."<br><br>나도 맛있는 집 앞에 줄을 서면 휴대폰을 보며 뒤를 잊는다. 처지를 바꿔 보면, 길을 막은 저 사람이 바로 지난주의 나일 수도 있다.</p>
+      <p class="src">— 『맹자』 이루 하편</p>
+    </div>
+
+    <section id="comments" class="comments" data-post="016"></section>
+
+    <section class="subscribe"></section>
+
+    <a class="back" href="/">← 목록으로</a>
+  </div>
+</article>
+
+<footer><div class="wrap">© 2026 boogl. 오늘도 부글부글, 그래도 삭이기.</div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/js/config.js"></script>
+<script src="/js/comments.js"></script>
+</body>
+</html>
